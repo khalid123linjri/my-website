@@ -1,0 +1,21 @@
+.boxA{
+    text-align: center;
+    color: blue;
+    margin-bottom: 50px;
+}
+.boxB{
+    text-align: center;
+    color: rgb(88, 88, 245);
+}
+.item{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    padding: 8px;
+}
+.item:hover{
+    background-color: rgb(179, 174, 174);
+    border-radius: 6px;
+}
